@@ -1,0 +1,54 @@
+# Environment variables - never commit these
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environment
+venv/
+env/
+.venv/
+ENV/
+
+# Temporary files - regenerated each run
+.tmp/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Credentials
+credentials.json
+token.json
+*.pem
+*.key
+
+# Logs
+*.log
+logs/
+
+# Test artifacts
+.coverage
+htmlcov/
